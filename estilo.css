@@ -120,6 +120,7 @@
 .container-parallax4 iframe {
     position: absolute;
     max-width: 1024px;
+    width: 90%;
     height: 450px;
     top: 25%;
     left: 0;
@@ -193,6 +194,7 @@
 
 .lista-horarios { 
     max-width: 768px;
+    width: 90%;
     position: absolute;
     margin: 0 auto;
     bottom: 20%;
@@ -204,6 +206,7 @@
 
 .lista-horarios li { 
     position: relative;
+    margin-bottom: 15px;
 }
 
 .lista-horarios li h3 {
@@ -259,15 +262,237 @@
     display: inline-block;
     width: 60px;
     height: 60px;
-    position: absolute;
-    bottom: 80px;
-    right: 50px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
 
     background-image: url("./arquivos-do-projeto/download-arquivos-do-projeto/assets/seta-para-cima.png");
     background-position: center;
     background-size: cover;
     background-color: #c4a47c;
     border-radius: 4px;
+}
+
+/* Media Queries para Responsividade */
+@media (max-width: 1024px) {
+    .container-parallax4 iframe {
+        max-width: 90%;
+        height: 400px;
+    }
+    
+    .container-contatos {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .topo img {
+        width: 70px;
+        left: 10%;
+    }
+
+    .topo div {
+        right: 10%;
+        top: 30%;
+    }
+
+    .topo div a {
+        margin-right: 15px;
+        font-size: 16px;
+    }
+
+    .container-parallax1 h1 {
+        font-size: 60px;
+        top: 50%;
+    }
+
+    .container-parallax2 h3,
+    .container-parallax3 h3,
+    .container-parallax4 h2 {
+        width: 90%;
+        font-size: 20px;
+    }
+
+    .container-parallax4 iframe {
+        height: 300px;
+        top: 20%;
+    }
+
+    .container-contatos {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .container-texto {
+        padding: 60px 0px;
+    }
+
+    .container-texto h2 {
+        font-size: 22px;
+    }
+
+    .container-parallax5 h2 {
+        font-size: 22px;
+        top: 15%;
+    }
+
+    .lista-horarios {
+        bottom: 10%;
+        width: 85%;
+    }
+
+    .container-rodape a {
+        right: 20px;
+        bottom: 60px;
+        width: 50px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    .topo {
+        height: 8vh;
+    }
+
+    .topo img {
+        width: 50px;
+        left: 5%;
+        top: 8px;
+    }
+
+    .topo div {
+        right: 5%;
+        top: 25%;
+    }
+
+    .topo div a {
+        margin-right: 10px;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .container-parallax1 h1 {
+        font-size: 40px;
+        top: 55%;
+    }
+
+    .container-parallax2,
+    .container-parallax3 {
+        height: 40vh;
+    }
+
+    .container-parallax2 h3,
+    .container-parallax3 h3 {
+        top: 40%;
+        font-size: 18px;
+        padding: 15px;
+    }
+
+    .container-parallax4 {
+        height: 80vh;
+    }
+
+    .container-parallax4 h2 {
+        font-size: 18px;
+        top: 5%;
+        padding: 15px;
+    }
+
+    .container-parallax4 iframe {
+        height: 250px;
+        top: 25%;
+    }
+
+    .container-contatos {
+        bottom: 5%;
+        padding: 12px;
+    }
+
+    .container-contatos p {
+        font-size: 14px;
+        line-height: 28px;
+    }
+
+    .container-texto {
+        padding: 40px 0px;
+    }
+
+    .container-texto h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .container-texto p {
+        font-size: 14px;
+        line-height: 28px;
+    }
+
+    .container-parallax5 {
+        height: 70vh;
+    }
+
+    .container-parallax5 h2 {
+        font-size: 20px;
+        top: 10%;
+        letter-spacing: 4px;
+    }
+
+    .lista-horarios {
+        bottom: 5%;
+    }
+
+    .lista-horarios li h3 {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .lista-horarios li p,
+    .texto-marrom {
+        font-size: 14px;
+    }
+
+    .container-rodape {
+        padding: 15px 20px;
+        font-size: 14px;
+        line-height: 28px;
+    }
+
+    .container-rodape a {
+        width: 40px;
+        height: 40px;
+        right: 15px;
+        bottom: 40px;
+    }
+}
+
+@media (max-width: 320px) {
+    .topo div a {
+        margin-right: 8px;
+        font-size: 12px;
+    }
+
+    .container-parallax1 h1 {
+        font-size: 32px;
+    }
+
+    .container-parallax4 iframe {
+        height: 200px;
+    }
+
+    .container-parallax5 h2 {
+        font-size: 18px;
+    }
+}
+
+/* Desabilitar parallax em dispositivos móveis para melhor performance */
+@media (max-width: 768px) {
+    .container-parallax1,
+    .container-parallax2,
+    .container-parallax3,
+    .container-parallax4,
+    .container-parallax5 {
+        background-attachment: scroll;
+    }
 }
 
 @media (max-height: 768px) {
